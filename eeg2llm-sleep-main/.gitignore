@@ -1,0 +1,12 @@
+data/
+output/
+results/
+
+*.csv
+*.edf
+*.tsv
+*.pkl
+
+__pycache__/
+
+*.log
